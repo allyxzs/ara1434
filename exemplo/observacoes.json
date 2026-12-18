@@ -1,0 +1,16 @@
+{
+  "observations": [
+    {
+      "target": "HI galaxy survey",
+      "freq_mhz": 1420.4,
+      "dish_m": 25,
+      "minutes": 120
+    },
+    {
+      "target": "Water maser",
+      "freq_mhz": 22235,
+      "dish_m": 25,
+      "minutes": 90
+    }
+  ]
+}
